@@ -7,9 +7,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const recipe =
-  "Simmer 500ml chicken stock with ginger 5 min, whisk in 2 tbsp miso, " +
-  "1 tbsp soy, 1 tsp sesame oil, boil 90g noodles 2 min, top 6.5-min " +
-  "egg, spring onion, nori; swirl beaten yolk off-heat for silk.";
+  "Simmer 500ml chicken stock, ginger, garlic 5 min, boil 90g noodles " +
+  "2 min; off heat whisk 1.5 tbsp miso, 1 tsp soy, 1 tsp sesame oil, " +
+  "swirl yolk; top halved 6.5-min egg, scallion, nori, chilli oil.";
 
 // The grader hands us an output folder; fall back to /output locally.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
